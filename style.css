@@ -1,0 +1,172 @@
+body {
+  background-color: #0f172a;
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+.links {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+}
+
+.links a {
+  text-decoration: none;
+  color: #93c5fd;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: #e5e7eb;
+}
+.container {
+  animation: fadeUp 0.8s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.links a {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #93c5fd;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.links svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.links a:hover {
+  color: #e5e7eb;
+  transform: translateY(-2px);
+}
+.about {
+  margin-top: 4rem;
+  text-align: center;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #93c5fd;
+}
+
+.about p {
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 1.5rem;
+}
+
+.about ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.about li {
+  font-size: 1rem;
+}
+.about {
+  opacity: 0;
+  animation: fadeUp 0.8s ease-out forwards;
+  animation-delay: 0.3s;
+}
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .about h2 {
+    font-size: 1.5rem;
+  }
+
+  p, .about p, .about li {
+    font-size: 0.95rem;
+  }
+
+  .links {
+    gap: 0.8rem;
+  }
+
+  .about ul {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+}
+h1, .about h2 {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+h1:hover, .about h2:hover {
+  color: #60a5fa;  /* Slightly brighter blue */
+  transform: translateY(-3px);
+}
+.links a:hover {
+  color: #e5e7eb;
+  transform: translateY(-3px) scale(1.1);
+}
+.about li {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.about li:hover {
+  transform: translateY(-2px);
+  color: #93c5fd;
+}
+.links a::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.links a:hover::after {
+  width: 100%;
+}
